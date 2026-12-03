@@ -1,8 +1,8 @@
 # syntax=docker/dockerfile:1
 
 ARG NODE_VERSION=24.14.1
-ARG PNPM_VERSION=12.9.1
-ARG GO_VERSION=1.27.1
+ARG PNPM_VERSION=12.26.0
+ARG GO_VERSION=1.27.4
 
 ## Node
 ################################################################################
